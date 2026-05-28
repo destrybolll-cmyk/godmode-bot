@@ -1,0 +1,4 @@
+python-telegram-bot[job-queue]==20.7
+aiosqlite
+flask==3.1.0
+gunicorn==21.2.0
